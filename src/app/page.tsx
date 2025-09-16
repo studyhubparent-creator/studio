@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Star, Award, User } from "lucide-react";
+import { ArrowRight, Star, Award, User, BookOpenCheck, Users as UsersIcon, GraduationCap } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
@@ -23,6 +23,12 @@ const teachers = [
   { id: "teacher3", name: "Birender Sir", subject: "Expert Teacher", experience: "10+ years" },
   { id: "teacher4", name: "Harish Chandra Patel", subject: "Chemistry", experience: "20+ years" },
   { id: "teacher5", name: "B D Pandey", subject: "Physics", experience: "15+ years" },
+];
+
+const stats = [
+    { icon: BookOpenCheck, value: "5+", label: "Classes" },
+    { icon: UsersIcon, value: "15+", label: "Batches" },
+    { icon: GraduationCap, value: "70+", label: "Students" },
 ];
 
 function getImage(id: string) {
@@ -89,6 +95,20 @@ export default function Home() {
       </section>
 
       <section className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                {stats.map((stat, index) => (
+                    <div key={index} className="flex flex-col items-center p-6 bg-muted/30 rounded-lg">
+                        <stat.icon className="h-12 w-12 text-primary mb-4" />
+                        <p className="text-4xl font-bold text-primary">{stat.value}</p>
+                        <p className="text-lg text-muted-foreground mt-2">{stat.label}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-24 bg-primary/5">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-headline font-bold text-primary">Our Expert Educators</h2>
