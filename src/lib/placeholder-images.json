@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "teacher1",
+      "description": "Photo of Ritesh Kumar",
+      "imageUrl": "https://picsum.photos/seed/teacher1/400/400",
+      "imageHint": "male teacher"
+    },
+    {
+      "id": "teacher2",
+      "description": "Photo of Sudhakar Patil",
+      "imageUrl": "https://picsum.photos/seed/teacher2/400/400",
+      "imageHint": "male teacher glasses"
+    },
+    {
+      "id": "teacher3",
+      "description": "Photo of Birender sir",
+      "imageUrl": "https://picsum.photos/seed/teacher3/400/400",
+      "imageHint": "male educator"
+    },
+    {
+      "id": "teacher4",
+      "description": "Photo of Harish Chandra Patel",
+      "imageUrl": "https://picsum.photos/seed/teacher4/400/400",
+      "imageHint": "male professor"
+    },
+    {
+      "id": "teacher5",
+      "description": "Photo of B D Pandey",
+      "imageUrl": "https://picsum.photos/seed/teacher5/400/400",
+      "imageHint": "educator man"
+    },
+    {
+      "id": "hero",
+      "description": "Students studying in a classroom",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "students classroom"
+    },
+    {
+      "id": "about-us-image",
+      "description": "Modern classroom environment",
+      "imageUrl": "https://picsum.photos/seed/about/800/600",
+      "imageHint": "modern classroom"
+    },
+    {
+      "id": "class-science",
+      "description": "Science laboratory equipment",
+      "imageUrl": "https://picsum.photos/seed/science/600/400",
+      "imageHint": "science lab"
+    },
+    {
+      "id": "class-commerce",
+      "description": "Business and finance charts",
+      "imageUrl": "https://picsum.photos/seed/commerce/600/400",
+      "imageHint": "business finance"
+    },
+    {
+      "id": "class-maths",
+      "description": "Mathematics formulas on a chalkboard",
+      "imageUrl": "https://picsum.photos/seed/maths/600/400",
+      "imageHint": "mathematics chalkboard"
+    }
+  ]
 }
