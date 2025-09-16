@@ -1,3 +1,4 @@
+
 {
   "placeholderImages": [
     {
@@ -59,6 +60,12 @@
       "description": "Mathematics formulas on a chalkboard",
       "imageUrl": "https://picsum.photos/seed/maths/600/400",
       "imageHint": "mathematics chalkboard"
+    },
+    {
+      "id": "class-10",
+      "description": "Students in a classroom during an exam",
+      "imageUrl": "https://picsum.photos/seed/class10/600/400",
+      "imageHint": "students exam"
     }
   ]
 }

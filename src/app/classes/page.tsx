@@ -19,6 +19,12 @@ const classes = [
     subjects: ["Accountancy", "Business Studies", "Economics"],
   },
   {
+    id: "class-10",
+    title: "Class 10th - Board Exam Prep",
+    description: "Intensive preparation for Class 10th board examinations, covering all major subjects to ensure top scores and a strong future academic base.",
+    subjects: ["Maths", "Science", "Social Studies", "English"],
+  },
+  {
     id: "class-maths",
     title: "Foundation Mathematics",
     description: "Specialized batches for students from Class 8th to 10th to build strong mathematical concepts and problem-solving skills from an early age.",
