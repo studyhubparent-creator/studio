@@ -49,6 +49,12 @@ export function Footer() {
               <Link href="#" className="hover:text-primary transition-colors"><Twitter className="h-5 w-5" /></Link>
               <Link href="#" className="hover:text-primary transition-colors"><Instagram className="h-5 w-5" /></Link>
             </div>
+            <div className="mt-4">
+                <h3 className="font-semibold text-foreground mb-4">Admin</h3>
+                <ul className="space-y-2">
+                    <li><Link href="/admin/login" className="text-sm hover:text-primary transition-colors">Admin Login</Link></li>
+                </ul>
+            </div>
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm">
