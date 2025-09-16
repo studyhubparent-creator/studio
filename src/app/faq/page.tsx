@@ -12,30 +12,39 @@ const faqs = [
       "We primarily offer coaching for Class 11th and 12th in both Science (Physics, Chemistry, Maths, Biology) and Commerce (Accountancy, Business Studies, Economics) streams. We also have foundation batches for students from Class 8th to 10th.",
   },
   {
-    question: "What is the duration of the courses?",
+    question: "How do you prepare students for competitive exams like JEE and NEET alongside board exams?",
     answer:
-      "Our main courses for Class 11th and 12th are year-long programs that align with the academic calendar. We also offer short-term crash courses and test series.",
-  },
-  {
-    question: "How are student's progress and performance tracked?",
-    answer:
-      "We conduct regular topic-wise tests, surprise tests, and full-length mock exams. Performance reports are shared with parents on a regular basis, and we hold parent-teacher meetings to discuss progress.",
+      "Our curriculum is designed to be integrated. We cover concepts from the ground up, focusing on both board exam patterns and the problem-solving skills required for competitive exams. We conduct separate doubt-clearing sessions and provide specialized material for JEE/NEET aspirants.",
   },
   {
     question: "What is the batch size?",
     answer:
-      "We maintain small batch sizes to ensure every student receives personalized attention from our teachers. This allows for better interaction and doubt-clearing sessions.",
+      "We believe in quality over quantity. Our batch sizes are kept small to ensure every student receives personalized attention from our teachers. This allows for better interaction, understanding, and doubt-clearing.",
+  },
+  {
+    question: "What are the timings of the classes? Are they flexible?",
+    answer:
+      "Classes are typically held in the evenings after school hours. We try to offer a couple of batch timings to accommodate different school schedules. Please contact our front desk for the latest schedule.",
+  },
+  {
+    question: "How are student's progress and performance tracked?",
+    answer:
+      "We conduct regular topic-wise tests, surprise tests, and full-length mock exams. Performance reports are shared with parents through our portal, and we hold parent-teacher meetings every quarter to discuss progress and strategies for improvement.",
   },
   {
     question: "Do you provide study materials?",
     answer:
-      "Yes, we provide comprehensive and meticulously prepared study materials, including detailed notes, practice question banks, and solutions to previous years' papers.",
+      "Yes, we provide comprehensive and meticulously prepared study materials, including detailed notes, practice question banks, and solutions to previous years' papers. Our material is updated regularly to keep up with the latest exam patterns.",
   },
   {
     question: "How can I enroll my child?",
     answer:
-      "You can visit our center at the address provided on our website for a counseling session and to complete the admission formalities. You can also call us at 94086 62622 or email us at studyhubank@gmail.com to schedule an appointment.",
+      "You can visit our center for a counseling session with our academic advisor and to complete the admission formalities. You can also call us at 94086 62622 or email us at studyhubank@gmail.com to schedule an appointment.",
   },
+  {
+    question: "How do you ensure the safety of students at the coaching center?",
+    answer: "The safety of our students is our top priority. Our premises are monitored by CCTV cameras, and we have dedicated staff to ensure a safe and secure environment for everyone."
+  }
 ];
 
 export default function FaqPage() {
