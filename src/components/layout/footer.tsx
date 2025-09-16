@@ -9,16 +9,20 @@ export function Footer() {
           <div>
             <Link href="/" className="flex items-center gap-2 text-primary font-bold text-xl mb-4">
               <BookOpen className="h-6 w-6" />
-              <span className="font-headline">Study Hub Central</span>
+              <span className="font-headline">Study Hub</span>
             </Link>
-            <p className="text-sm">Your partner in academic excellence.</p>
+            <p className="text-sm">Excellence in Education.</p>
           </div>
           <div>
             <h3 className="font-semibold text-foreground mb-4">Quick Links</h3>
             <ul className="space-y-2">
-              <li><Link href="/about" className="text-sm hover:text-primary transition-colors">About Us</Link></li>
+              <li><Link href="/about" className="text-sm hover:text-primary transition-colors">About</Link></li>
+              <li><Link href="/teachers" className="text-sm hover:text-primary transition-colors">Teachers</Link></li>
               <li><Link href="/classes" className="text-sm hover:text-primary transition-colors">Classes</Link></li>
+              <li><Link href="/services" className="text-sm hover:text-primary transition-colors">Services</Link></li>
+              <li><Link href="/testimonials" className="text-sm hover:text-primary transition-colors">Testimonials</Link></li>
               <li><Link href="/faq" className="text-sm hover:text-primary transition-colors">FAQ</Link></li>
+              <li><Link href="/contact" className="text-sm hover:text-primary transition-colors">Contact</Link></li>
             </ul>
           </div>
           <div>
@@ -48,7 +52,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Study Hub Central. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Study Hub. All rights reserved.</p>
         </div>
       </div>
     </footer>

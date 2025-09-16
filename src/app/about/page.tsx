@@ -32,7 +32,7 @@ export default function AboutPage() {
     <div className="bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
         <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-headline font-bold text-primary">About Study Hub Central</h1>
+            <h1 className="text-4xl md:text-5xl font-headline font-bold text-primary">About Study Hub</h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
                 Discover the story, mission, and people behind our success in shaping futures.
             </p>
@@ -42,7 +42,7 @@ export default function AboutPage() {
             <div className="space-y-6 text-foreground/90">
                 <h2 className="text-2xl font-semibold text-primary">Who We Are</h2>
                 <p>
-                Study Hub Central was founded with a simple yet powerful goal: to make quality education accessible and effective. What started as a small group of passionate educators has grown into a thriving learning community, helping hundreds of students from Ankleshwar and beyond to excel in their studies.
+                Study Hub was founded with a simple yet powerful goal: to make quality education accessible and effective. What started as a small group of passionate educators has grown into a thriving learning community, helping hundreds of students from Ankleshwar and beyond to excel in their studies.
                 </p>
                 <p>
                 We specialize in comprehensive coaching for science and commerce streams for classes 11th and 12th. Our teaching philosophy is centered around building strong conceptual foundations, encouraging critical thinking, and providing personalized guidance to address each student's unique learning needs.

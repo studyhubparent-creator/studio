@@ -5,8 +5,8 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'Study Hub Central',
-  description: 'Your partner in academic excellence.',
+  title: 'Study Hub',
+  description: 'Excellence in Education.',
 };
 
 export default function RootLayout({

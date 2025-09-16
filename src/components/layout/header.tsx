@@ -10,9 +10,13 @@ import { cn } from "@/lib/utils";
 
 const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/teachers", label: "Teachers" },
   { href: "/classes", label: "Classes" },
-  { href: "/about", label: "About Us" },
+  { href: "/services", label: "Services" },
+  { href: "/testimonials", label: "Testimonials" },
   { href: "/faq", label: "FAQ" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Header() {
@@ -25,7 +29,7 @@ export function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-center gap-2 text-primary font-bold text-xl">
               <BookOpen className="h-6 w-6" />
-              <span className="font-headline">Study Hub Central</span>
+              <span className="font-headline">Study Hub</span>
             </Link>
           </div>
           <nav className="hidden md:flex items-center space-x-1">
@@ -65,7 +69,7 @@ export function Header() {
                   <div className="p-4 border-b">
                     <Link href="/" className="flex items-center gap-2 text-primary font-bold text-xl">
                       <BookOpen className="h-6 w-6" />
-                      <span className="font-headline">Study Hub Central</span>
+                      <span className="font-headline">Study Hub</span>
                     </Link>
                   </div>
                   <nav className="flex-grow flex flex-col space-y-2 p-4">

@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Star, Award } from "lucide-react";
+import { ArrowRight, Star, Award, User } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 const achievements = [
   { name: "Lakshya Yadav", details: "Class 11th Commerce", score: "90%" },
@@ -47,7 +48,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative h-full flex flex-col items-center justify-center text-center p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold mb-4 leading-tight drop-shadow-lg">
-            Unlock Your Potential at Study Hub Central
+            Unlock Your Potential at Study Hub
           </h1>
           <p className="text-lg md:text-xl max-w-3xl mb-8 drop-shadow-md">
             Dedicated teachers, proven results. Join us to build a brighter future.
@@ -100,19 +101,14 @@ export default function Home() {
               const teacherImage = getImage(teacher.id);
               return (
               <Card key={teacher.name} className="text-center overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 shadow-md hover:shadow-xl">
-                <CardContent className="p-0">
-                  {teacherImage && (
-                    <Image
-                      src={teacherImage.imageUrl}
-                      alt={`Photo of ${teacher.name}`}
-                      data-ai-hint={teacherImage.imageHint}
-                      width={400}
-                      height={400}
-                      className="w-full h-56 object-cover"
-                    />
-                  )}
+                <CardContent className="p-6 flex justify-center">
+                    <Avatar className="h-24 w-24">
+                        <AvatarFallback>
+                            <User className="h-12 w-12" />
+                        </AvatarFallback>
+                    </Avatar>
                 </CardContent>
-                <CardHeader className="pt-4 pb-2">
+                <CardHeader className="pt-2 pb-2">
                   <CardTitle className="text-lg">{teacher.name}</CardTitle>
                   <CardDescription>{teacher.subject}</CardDescription>
                 </CardHeader>
