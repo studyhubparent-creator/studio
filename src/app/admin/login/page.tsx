@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -22,6 +21,7 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
+import { useToast } from "@/hooks/use-toast";
 
 const formSchema = z.object({
   email: z.string().email({ message: "Invalid email address." }),
@@ -30,20 +30,30 @@ const formSchema = z.object({
 
 export default function AdminLoginPage() {
   const router = useRouter();
+  const { toast } = useToast();
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      email: "",
-      password: "",
+      email: "admin@example.com",
+      password: "password",
     },
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    // NOTE: This is a placeholder.
-    // In a real app, you would handle authentication here.
-    console.log(values);
-    // For this demo, we'll just redirect to the dashboard on any submission.
-    router.push("/admin/dashboard");
+    // NOTE: This is a placeholder for actual authentication.
+    if (values.email === "admin@example.com" && values.password === "password") {
+      toast({
+        title: "Login Successful",
+        description: "Redirecting to the admin dashboard.",
+      });
+      router.push("/admin/dashboard");
+    } else {
+      toast({
+        variant: "destructive",
+        title: "Login Failed",
+        description: "Invalid email or password.",
+      });
+    }
   }
 
   return (
@@ -52,7 +62,7 @@ export default function AdminLoginPage() {
         <CardHeader className="text-center">
           <CardTitle className="text-2xl font-headline">Admin Login</CardTitle>
           <CardDescription>
-            Enter your credentials to access the dashboard.
+            Use email: admin@example.com and password: password
           </CardDescription>
         </CardHeader>
         <CardContent>
