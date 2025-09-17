@@ -64,5 +64,14 @@
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
+  },
+  "vercel": {
+    "build": {
+      "command": "next build"
+    },
+    "ignoreBuildScript": {
+      "updated-dependencies": ["next"],
+      "untracked-files": ["next.config.js", "tsconfig.json", ".next"]
+    }
   }
 }
